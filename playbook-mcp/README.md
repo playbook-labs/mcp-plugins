@@ -42,7 +42,7 @@ The assistant can then do what your Playbook account can do, in the workspaces t
 
 - Your requests to the assistant stay with the assistant. The plugin sends Playbook only the tool calls the assistant makes: a tool name and its arguments.
 - The server passes each call to Playbook's API and returns the result to the assistant.
-- Playbook records usage analytics for each tool call in PostHog, linked to your Playbook user: the tool name, how long it took, whether it failed, and its arguments with passwords, upload credentials, note text and descriptions removed. Tool results are not recorded.
+- Playbook records usage analytics for each tool call in PostHog, linked to your Playbook user: the assistant app that made the call, the tool name, how long it took, the size of the result, the names of the arguments it used, and, if it failed, the type of error. The values of the arguments, the content of results and the text of your conversation are not recorded.
 - Playbook's [privacy policy](https://www.playbook.com/privacy/) and [terms](https://www.playbook.com/terms/) apply.
 
 ## What it cannot do
